@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1f5f9;
+  --border-default: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-text: #ffffff;
+  --accent-subtle: #eff6ff;
+
+  --supported-bg: #dcfce7;
+  --supported-text: #166534;
+  --supported-border: #bbf7d0;
+  --contradicted-bg: #fee2e2;
+  --contradicted-text: #991b1b;
+  --contradicted-border: #fecaca;
+  --nei-bg: #fef9c3;
+  --nei-text: #854d0e;
+  --nei-border: #fde68a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0b1120;
+    --bg-surface: #1e293b;
+    --bg-subtle: #162032;
+    --border-default: #334155;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --accent: #3b82f6;
+    --accent-hover: #2563eb;
+    --accent-text: #ffffff;
+    --accent-subtle: #172554;
+
+    --supported-bg: #14532d;
+    --supported-text: #86efac;
+    --supported-border: #166534;
+    --contradicted-bg: #7f1d1d;
+    --contradicted-text: #fca5a5;
+    --contradicted-border: #991b1b;
+    --nei-bg: #713f12;
+    --nei-text: #fde047;
+    --nei-border: #854d0e;
+  }
+}
+
+@theme inline {
+  --color-page: var(--bg-page);
+  --color-surface: var(--bg-surface);
+  --color-subtle: var(--bg-subtle);
+  --color-border: var(--border-default);
+  --color-primary: var(--text-primary);
+  --color-secondary: var(--text-secondary);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-text: var(--accent-text);
+  --color-accent-subtle: var(--accent-subtle);
+
+  --color-supported-bg: var(--supported-bg);
+  --color-supported-text: var(--supported-text);
+  --color-supported-border: var(--supported-border);
+  --color-contradicted-bg: var(--contradicted-bg);
+  --color-contradicted-text: var(--contradicted-text);
+  --color-contradicted-border: var(--contradicted-border);
+  --color-nei-bg: var(--nei-bg);
+  --color-nei-text: var(--nei-text);
+  --color-nei-border: var(--nei-border);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}

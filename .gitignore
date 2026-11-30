@@ -1,0 +1,25 @@
+# Environment secrets
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+*.tsbuildinfo
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# Generated evaluation output
+backend/evaluation/results.csv
